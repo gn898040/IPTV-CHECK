@@ -1,1 +1,59 @@
 #EXTM3U
+#EXTINF:-1 group-title="港澳臺" tvg-name="ASTRO AEC",ASTRO AEC
+http://50.7.38.210:8072/AEC/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 group-title="港澳臺" tvg-name="ASTRO AOD",ASTRO AOD
+http://50.7.38.210:8072/Aodhd/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 group-title="港澳臺" tvg-name="CGN TV 中文臺",CGN TV 中文臺
+https://d3e05csss9c272.cloudfront.net/out/v1/f0bf71c57581470fb9379f603e8f5d83/CGNWebLiveCN.m3u8
+#EXTINF:-1 group-title="港澳臺" tvg-name="CNA",CNA
+http://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_4.m3u8?zshijd
+#EXTINF:-1 group-title="港澳臺" tvg-name="HOY TV",HOY TV
+https://cdn.qd.je/163189/hoy
+#EXTINF:-1 group-title="港澳臺" tvg-name="HOY資訊",HOY資訊
+http://50.7.38.210:8072/hoycaijing_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 group-title="港澳臺" tvg-name="Pet Club TV",Pet Club TV
+https://petclub-samsungaus.amagi.tv/playlist.m3u8
+#EXTINF:-1 group-title="港澳臺" tvg-name="RHK 31",RHK 31
+https://rthktv31-live.akamaized.net/hls/live/2036818/RTHKTV31/master.m3u8
+#EXTINF:-1 group-title="港澳臺" tvg-name="RTHK32",RTHK32
+https://cdn.qd.je/163189/rthk32
+#EXTINF:-1 group-title="港澳臺" tvg-name="TVB Plus",TVB Plus
+http://167.88.62.43:64012/0.ts
+#EXTINF:-1 group-title="港澳臺" tvg-name="TVB功夫臺",TVB功夫臺
+https://hrtv.118138.xyz/hr/VFZCIOWKn-Wkq-eypA.m3u8
+#EXTINF:-1 group-title="港澳臺" tvg-name="TVB千禧經典",TVB千禧經典
+http://50.7.38.210:8072/Tvbclassic/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 group-title="港澳臺" tvg-name="TVB娛樂新聞臺",TVB娛樂新聞臺
+https://hrtv.118138.xyz/hr/VFZC5aix5LmQ5paw6Ze7.m3u8
+#EXTINF:-1 group-title="港澳臺" tvg-name="三立新聞",三立新聞
+http://50.7.38.210:8072/ctiasia_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 group-title="港澳臺" tvg-name="中天娛樂臺",中天娛樂臺
+https://hrtv.118138.xyz/hr/5Lit5aSp5aix5LmQ.m3u8
+#EXTINF:-1 group-title="港澳臺" tvg-name="中視菁採",中視菁採
+http://167.88.62.43:64009/0.ts
+#EXTINF:-1 group-title="港澳臺" tvg-name="原住民族電視",原住民族電視
+https://streamipcfapp.akamaized.net/live/_definst_/live_720/key_b1500.m3u8
+#EXTINF:-1 group-title="港澳臺" tvg-name="唯心電視",唯心電視
+http://mobile.ccdntech.com/transcoder/_definst_/vod164_Live/live/playlist.m3u8
+#EXTINF:-1 group-title="港澳臺" tvg-name="明珠臺",明珠臺
+http://120.238.94.82:9901/tsfile/live/1008_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="港澳臺" tvg-name="民視第一臺",民視第一臺
+https://hrtv.118138.xyz/hr/5rCR6KeG56ys5LiA5Y-w.m3u8
+#EXTINF:-1 group-title="港澳臺" tvg-name="澳門蓮花",澳門蓮花
+http://180.141.153.174:8989/hls/13/index.m3u8
+#EXTINF:-1 group-title="港澳臺" tvg-name="美亞電影",美亞電影
+http://ksyun-hdllive.miglass.mi.com/live/22cnz9wywkr8fk2uu79bv5xb7x54dddhbygyezka6epb3ftqw4p47j5k93vt.flv
+#EXTINF:-1 group-title="港澳臺" tvg-name="美食星球",美食星球
+http://167.88.62.43:64017/0.ts
+#EXTINF:-1 group-title="港澳臺" tvg-name="翡翠劇集臺",翡翠劇集臺
+https://amg01868-amg01868c5-tvbanywhere-us-4493.playouts.now.amagi.tv/playlist/amg01868-tvbusa-tvbdrama-tvbanywhereus/playlist.m3u8
+#EXTINF:-1 group-title="港澳臺" tvg-name="翡翠臺",翡翠臺
+http://120.238.94.82:9901/tsfile/live/1007_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="港澳臺" tvg-name="華視新聞",華視新聞
+http://38.64.72.148/hls/modn/list/4025/playlist.m3u8
+#EXTINF:-1 group-title="港澳臺" tvg-name="鳳凰中文",鳳凰中文
+http://120.198.84.146:9901/tsfile/live/1053_1.m3u8
+#EXTINF:-1 group-title="港澳臺" tvg-name="鳳凰資訊",鳳凰資訊
+http://183.239.248.218:8181/tsfile/live/1015_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="港澳臺" tvg-name="鳳凰香港",鳳凰香港
+http://43.152.224.209/qctv.fengshows.cn/live/0701phk72.m3u8
